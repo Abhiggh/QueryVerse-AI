@@ -3,7 +3,7 @@ QueryVerse AI is an LLM-powered SQL learning assistant that converts natural lan
 
 
 ## ✨ Features
-### 🧠 1. Natural Language → SQL
+### 🧠 1. SQL Generator 
 
 Describe your requirement in simple English.
 
@@ -18,6 +18,8 @@ SELECT *
 FROM employees
 WHERE salary > 50000;
 ```
+<img width="1791" height="908" alt="Screenshot 2026-08-08 195638" src="https://github.com/user-attachments/assets/6d394582-45c7-4f7c-8629-d585e07afa9d" />
+
 
 ### 📖 2. SQL Explanation
 
