@@ -82,7 +82,7 @@ git clone https://github.com/Abhiggh/QueryVerse-AI.git
 Move into the project directory:
 
 ```bash
-cd QueryVerseAI
+cd QueryVerse-AI
 ```
 
 2. Create a virtual environment
