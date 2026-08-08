@@ -16,3 +16,50 @@ QueryVerse AI generates:
 SELECT *
 FROM employees
 WHERE salary > 50000;
+```
+
+### 📖 2. SQL Explanation
+
+Paste an SQL query and QueryVerse AI explains it in simple language.
+
+Example:
+```sql
+SELECT name, salary
+FROM employees
+WHERE salary > 50000;
+```
+The AI explains:
+
+- SELECT → selects the required columns
+- FROM → specifies the table
+- WHERE → filters the records
+- salary > 50000 → selects employees earning more than 50000
+
+This makes the application useful for beginners who are learning SQL.
+
+### 🛠️ 3. SQL Error Fixer
+
+Paste an incorrect SQL query and the AI identifies possible mistakes and provides a corrected version.
+
+Example:
+
+```sql
+SELEC * FORM employees;
+```
+The AI can identify:
+
+Incorrect SELECT keyword
+Incorrect FROM keyword
+
+and provide the corrected query.
+
+
+
+
+
+
+
+
+
+
+
