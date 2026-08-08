@@ -20,7 +20,6 @@ WHERE salary > 50000;
 ```
 <img width="1791" height="908" alt="Screenshot 2026-08-08 195638" src="https://github.com/user-attachments/assets/6d394582-45c7-4f7c-8629-d585e07afa9d" />
 
-
 ### 📖 2. SQL Explanation
 
 Paste an SQL query and QueryVerse AI explains it in simple language.
@@ -39,6 +38,8 @@ The AI explains:
 - salary > 50000 → selects employees earning more than 50000
 
 This makes the application useful for beginners who are learning SQL.
+<img width="1783" height="897" alt="Screenshot 2026-08-08 195754" src="https://github.com/user-attachments/assets/0ba1d275-2970-4bee-86be-ba8c40b1f2f2" />
+<img width="1806" height="912" alt="Screenshot 2026-08-08 195841" src="https://github.com/user-attachments/assets/e2916960-217b-4d92-a4d5-774cc7c6553a" />
 
 ### 🛠️ 3. SQL Error Fixer
 
@@ -55,6 +56,8 @@ Incorrect SELECT keyword
 Incorrect FROM keyword
 
 and provide the corrected query.
+<img width="1782" height="882" alt="Screenshot 2026-08-08 195923" src="https://github.com/user-attachments/assets/abadb0bc-6710-4d4c-8e2f-ea736abfeeba" />
+<img width="1821" height="898" alt="Screenshot 2026-08-08 195940" src="https://github.com/user-attachments/assets/c18d74d8-3bee-4282-98fb-d508394aed08" />
 
 
 ## 🛠️ Technologies Used
