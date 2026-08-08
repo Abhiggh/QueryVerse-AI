@@ -54,6 +54,55 @@ Incorrect FROM keyword
 and provide the corrected query.
 
 
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+| :--- | :--- |
+| Python | Application logic & backend processing |
+| Streamlit | Web application interface |
+| Gemini API | Large Language Model integration |
+| python-dotenv | Environment variable & API key security |
+| SQL | Query generation, explanation, and error correction |
+| Git & GitHub | Source code control & repository hosting |
+
+
+## ⚙️ Installation & Setup
+1. Clone the repository
+
+```sql
+git clone https://github.com/YOUR_USERNAME/QueryVerseAI.git
+```
+Move into the project directory:
+
+```sql
+cd QueryVerseAI
+```
+
+2. Create a virtual environment
+Windows
+```sql
+python -m venv .venv
+```
+Activate it:
+
+Command Prompt
+```sql
+.venv\Scripts\activate
+```
+PowerShell
+```sql
+.\.venv\Scripts\Activate.ps1
+```
+
+3. Install dependencies
+```sql
+pip install -r requirements.txt
+```
+```sql
+SELEC * FORM employees;
+```
+
+
 
 
 
