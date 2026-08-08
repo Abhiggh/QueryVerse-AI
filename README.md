@@ -1,6 +1,7 @@
 # QueryVerse-AI
 QueryVerse AI is an LLM-powered SQL learning assistant that converts natural language into SQL queries, explains SQL concepts in simple language, and helps identify and correct SQL errors using the Gemini API. Built with Python and Streamlit.
 
+
 ## ✨ Features
 ### 🧠 1. Natural Language → SQL
 
@@ -67,46 +68,95 @@ and provide the corrected query.
 
 
 ## ⚙️ Installation & Setup
+Prerequisites:
+Before running the project, make sure you have:
+- Python 3.10+
+- Git
+- A Gemini API key
+
 1. Clone the repository
 
-```sql
+```bash
 git clone https://github.com/YOUR_USERNAME/QueryVerseAI.git
 ```
 Move into the project directory:
 
-```sql
+```bash
 cd QueryVerseAI
 ```
 
 2. Create a virtual environment
 Windows
-```sql
+```bash
 python -m venv .venv
 ```
-Activate it:
+Activate the Environment
 
 Command Prompt
-```sql
+```cmd
 .venv\Scripts\activate
 ```
 PowerShell
-```sql
+```powershell
 .\.venv\Scripts\Activate.ps1
 ```
+After activation, you should see:
+```
+(.venv)
+```
+at the beginning of your terminal.
 
 3. Install dependencies
-```sql
+```bash
 pip install -r requirements.txt
 ```
-```sql
-SELEC * FORM employees;
+
+
+## 🔑 Gemini API Configuration
+
+QueryVerse AI requires a Gemini API key to communicate with the LLM.
+
+Create a .env file in the root directory:
+```
+GEMINI_API_KEY=YOUR_API_KEY_HERE
+```
+Replace:
+```
+YOUR_API_KEY_HERE
+```
+with your actual Gemini API key.
+
+
+## ▶️ Running the Application
+
+After activating the virtual environment and installing the dependencies, run:
+```bash
+streamlit run app.py
 ```
 
 
+## 🧠 LLM Concepts Demonstrated
 
+This project demonstrates practical usage of Large Language Models.
 
+### LLM API Integration
 
+The application sends user prompts to the Gemini API and receives generated responses.
 
+### Prompt Engineering
+
+Different prompts are created for different tasks:
+- SQL Generation
+- SQL Explanation
+- SQL Error Correction
+
+### Natural Language to SQL
+
+The application demonstrates how an LLM can translate human language into a structured query language.
+
+### AI-Assisted Learning
+
+Instead of simply generating SQL, the application also explains queries and helps users understand SQL concepts.
 
 
 
