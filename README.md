@@ -1,4 +1,6 @@
-# QueryVerse-AI
+<h1 align="center">QueryVerse-AI</h1>
+<p align="center"> <a href="https://queryverse-ai.streamlit.app/"><strong>🚀 Launch Live Streamlit App</strong></a></p>
+
 QueryVerse AI is an LLM-powered SQL learning assistant that converts natural language into SQL queries, explains SQL concepts in simple language, and helps identify and correct SQL errors using the Gemini API. Built with Python and Streamlit.
 
 
